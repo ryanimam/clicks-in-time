@@ -19,7 +19,7 @@ The idea is to bring the flexibility of a page-based workspace to photography, a
 - Backend: Java, Spring Boot, Maven
 - Database: SQLite
 
-## About
+## Motivation
 
 A personal project to explore full-stack development, object-oriented design and modern web technologies while building something I'd use myself.
 
